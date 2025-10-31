@@ -1,0 +1,7 @@
+pyrogram==2.0.106
+pytgcalls==0.3.27
+yt-dlp==2025.01.01
+ffmpeg-python
+python-dotenv
+aiohttp
+sqlalchemy
